@@ -1,0 +1,17 @@
+# Compilados
+build/
+out/
+dist/
+*.class
+
+# IDEs
+.idea/
+*.iml
+nbproject/
+build.xml
+manifest.mf
+.vscode/
+
+# Sistema operativo
+Thumbs.db
+.DS_Store
